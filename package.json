@@ -1,0 +1,12 @@
+{
+  "name": "meu-backend",
+  "version": "1.0.0",
+  "description": "Função para o LifeSync AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
